@@ -1,0 +1,1 @@
+manim-voiceover[openai]>=0.3.7
