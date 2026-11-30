@@ -1,0 +1,927 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+[11/30/26 23:30:33] WARNING  SoX could not be found!             __init__.py:10
+
+                                 If you do not have SoX, proceed
+                             here:
+                                  - - -
+                             http://sox.sourceforge.net/ - - -
+
+                                 If you do (or think that you
+                             should) have SoX, double-check your
+                                 path variables.
+
+Manim Community v0.22.1
+
+[11/30/26 23:30:36] INFO     Writing                    tex_file_writing.py:110
+                             \special{dvisvgm:raw <g
+                             id='unique000'>}0\special{
+                             dvisvgm:raw </g>} to
+                             F:\postgraduate\jujustu-te
+                             st\manimations\review_arti
+                             facts\stage1_bpe_baseline\
+                             _render\Tex\ab0de9a363d86c
+                             5f.tex
+[11/30/26 23:30:39] INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 0: FadeIn(Text('训练语料  ·  low × 3   lower × 1')):   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 0 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             00.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 1 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             01.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 2: FadeIn(VGroup of 4 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 2 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             02.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 3: FadeIn(VGroup of 4 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]
+
+[11/30/26 23:30:40] INFO     Animation 3 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             03.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 4: FadeIn(VGroup of 4 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 4 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             04.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 5: FadeIn(VGroup of 6 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 5 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             05.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 6: FadeIn(Text('总符号数  18')):   0%|          | 0/5 [00:00<?, ?it/s]
+
+                    INFO     Animation 6 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             06.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 7 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             07.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 8 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             08.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 9: FadeIn(SurroundingRectangle):   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 9 : Partial     scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             09.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 10 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             10.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 11: FadeOut(SurroundingRectangle), etc.:   0%|          | 0/9 [00:00<?, ?it/s]
+
+[11/30/26 23:30:41] INFO     Animation 11 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             11.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 12 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             12.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 13: FadeOut(Text('l 与 w 中间隔着 o，跳过')), etc.:   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 13 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             13.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 14 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             14.mp4'
+                    INFO     Writing                    tex_file_writing.py:110
+                             \special{dvisvgm:raw <g
+                             id='unique000'>}1\special{
+                             dvisvgm:raw </g>} to
+                             F:\postgraduate\jujustu-te
+                             st\manimations\review_arti
+                             facts\stage1_bpe_baseline\
+                             _render\Tex\e6a566ad7d876b
+                             8c.tex
+[11/30/26 23:30:42] INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 15: FadeIn(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 15 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             15.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 16: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+[11/30/26 23:30:43] INFO     Animation 16 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             16.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 17: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 17 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             17.mp4'
+                    INFO     Writing                    tex_file_writing.py:110
+                             \special{dvisvgm:raw <g
+                             id='unique000'>}2\special{
+                             dvisvgm:raw </g>} to
+                             F:\postgraduate\jujustu-te
+                             st\manimations\review_arti
+                             facts\stage1_bpe_baseline\
+                             _render\Tex\92c26d21f4d400
+                             ae.tex
+[11/30/26 23:30:44] INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 18: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 18 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             18.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 19: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 19 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             19.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 20: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 20 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             20.mp4'
+                    INFO     Writing                    tex_file_writing.py:110
+                             \special{dvisvgm:raw <g
+                             id='unique000'>}3\special{
+                             dvisvgm:raw </g>} to
+                             F:\postgraduate\jujustu-te
+                             st\manimations\review_arti
+                             facts\stage1_bpe_baseline\
+                             _render\Tex\9ca767606662f6
+                             43.tex
+[11/30/26 23:30:46] INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 21: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 21 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             21.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 22: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 22 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             22.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 23: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 23 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             23.mp4'
+                    INFO     Writing                    tex_file_writing.py:110
+                             \special{dvisvgm:raw <g
+                             id='unique000'>}4\special{
+                             dvisvgm:raw </g>} to
+                             F:\postgraduate\jujustu-te
+                             st\manimations\review_arti
+                             facts\stage1_bpe_baseline\
+                             _render\Tex\b6e1e0d35a22cf
+                             8a.tex
+[11/30/26 23:30:47] INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 24: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 24 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             24.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 25: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 25 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             25.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 26: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+[11/30/26 23:30:48] INFO     Animation 26 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             26.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 27: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 27 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             27.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 28: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 28 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             28.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 29: FadeOut(Line):   0%|          | 0/3 [00:00<?, ?it/s]
+
+                    INFO     Animation 29 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             29.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 30: ReplacementTransform(Text('总符号数  18')):   0%|          | 0/5 [00:00<?, ?it/s]
+
+                    INFO     Animation 30 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             30.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 31 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             31.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 32: FadeIn(SurroundingRectangle), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 32 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             32.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+[11/30/26 23:30:49] INFO     Animation 33 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             33.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 34 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             34.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 35: FadeOut(SurroundingRectangle), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+
+                    INFO     Animation 35 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             35.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 36 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             36.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 37: FadeOut(SurroundingRectangle), etc.:   0%|          | 0/10 [00:00<?, ?it/s]
+Animation 37: FadeOut(SurroundingRectangle), etc.:  90%|######### | 9/10 [00:00<00:00, 88.64it/s]
+
+[11/30/26 23:30:50] INFO     Animation 37 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             37.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 38: ReplacementTransform(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]
+
+                    INFO     Animation 38 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             38.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 39: FadeIn(Text('规则 1   l + o → lo')), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 39 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             39.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+[11/30/26 23:30:51] INFO     Animation 40 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             40.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 41: FadeIn(Text('旧邻接 (o, w) 已消失')), etc.:   0%|          | 0/6 [00:00<?, ?it/s]
+
+                    INFO     Animation 41 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             41.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 42 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             42.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 43: FadeIn(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 43 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             43.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 44: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 44 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             44.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 45: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+[11/30/26 23:30:52] INFO     Animation 45 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             45.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 46: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 46 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             46.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 47: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 47 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             47.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 48: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 48 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             48.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 49: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 49 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             49.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 50: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 50 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             50.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 51: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 51 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             51.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 52: ReplacementTransform(Line), etc.:   0%|          | 0/7 [00:00<?, ?it/s]
+
+                    INFO     Animation 52 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             52.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 53: FadeOut(Line):   0%|          | 0/3 [00:00<?, ?it/s]
+
+                    INFO     Animation 53 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             53.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 54: ReplacementTransform(Text('总符号数  14')), etc.:   0%|          | 0/6 [00:00<?, ?it/s]
+
+[11/30/26 23:30:53] INFO     Animation 54 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             54.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 55 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             55.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 56: FadeOut(FrequencyTable of 6 submobjects), etc.:   0%|          | 0/10 [00:00<?, ?it/s]
+
+                    INFO     Animation 56 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             56.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 57: ReplacementTransform(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]
+
+[11/30/26 23:30:54] INFO     Animation 57 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             57.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 58: FadeIn(Text('规则 2   lo + w → low')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+
+                    INFO     Animation 58 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             58.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+[11/30/26 23:30:55] INFO     Animation 59 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             59.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 60: FadeOut(Text('训练语料  ·  low × 3   lower × 1')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+Animation 60: FadeOut(Text('训练语料  ·  low × 3   lower × 1')), etc.:  88%|########7 | 7/8 [00:00<00:00, 59.86it/s]
+
+                    INFO     Animation 60 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             60.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+[11/30/26 23:30:56] INFO     Animation 61 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             61.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 62: _MethodAnimation(ScreenRectangle):   0%|          | 0/11 [00:00<?, ?it/s]
+
+                    INFO     Animation 62 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             62.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 63: Indicate(Text('规则 1   l + o → lo')), etc.:   0%|          | 0/10 [00:00<?, ?it/s]
+
+                    INFO     Animation 63 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             63.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 64 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             64.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 65: Indicate(Text('规则 2   lo + w → low')), etc.:   0%|          | 0/11 [00:00<?, ?it/s]
+Animation 65: Indicate(Text('规则 2   lo + w → low')), etc.:  91%|######### | 10/11 [00:00<00:00, 93.12it/s]
+
+                    INFO     Animation 65 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             65.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 66: FadeIn(Text('没有匹配规则，停止切分')):   0%|          | 0/6 [00:00<?, ?it/s]
+
+[11/30/26 23:30:57] INFO     Animation 66 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             66.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+
+Animation 67: _MethodAnimation(ScreenRectangle):   0%|          | 0/11 [00:00<?, ?it/s]
+Animation 67: _MethodAnimation(ScreenRectangle):  91%|######### | 10/11 [00:00<00:00, 92.43it/s]
+
+                    INFO     Animation 67 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             67.mp4'
+                    INFO     Caching disabled.             cairo_renderer.py:89
+                    INFO     Animation 68 : Partial    scene_file_writer.py:173
+                             movie file written in
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\partial_movie_files
+                             \Stage1V3BPE\uncached_000
+                             68.mp4'
+                    INFO     Combining to Movie file.  scene_file_writer.py:877
+[11/30/26 23:31:00] WARNING  Some options were not     scene_file_writer.py:944
+                             used: {'shortest': '1',
+                             'metadata':
+                             'comment=Rendered with
+                             Manim Community v0.22.1'}
+                    INFO                               scene_file_writer.py:999
+                             File ready at
+                             'F:\postgraduate\jujustu-
+                             test\manimations\review_a
+                             rtifacts\stage1_bpe_basel
+                             ine\_render\videos\main\4
+                             80p15\Stage1_V3_BPE_Seren
+                             a.mp4'
+
+[11/30/26 23:31:01] INFO     Rendered Stage1V3BPE                manager.py:226
+                             Played 69 animations
