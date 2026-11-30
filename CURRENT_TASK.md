@@ -1,8 +1,8 @@
 # 当前任务
 
-**阶段：Stage 1 Tokenizer V4 视觉升级。**
+**阶段：Stage 1 · Tokenizer V4 视觉升级。**
 
-本轮建立项目规范并确认可追溯的 V3 基线。交付根目录 `AGENTS.md`、`PROJECT_BRIEF.md`、`STYLE_GUIDE.md`、`CURRENT_TASK.md`。本轮是文档任务，动画源码、配音和媒体保持原样，动画交付物适用于后续制作轮次。
+本任务属于 **AI 技术教学视频项目（AI Education）** 的 Tokenizer 课程。沿用已批准的课程内容。首个制作目标是参照 3Blue1Brown 数学可视化理念，产出字符级 BPE 的单章样片。
 
 ## 开发约束
 

@@ -1,6 +1,8 @@
-# Manim 教学动画
+# AI 技术教学视频项目（AI Education）
 
-本项目用 Manim 演示 Tokenizer 的处理过程，包括 Unicode、UTF-8、字符级 BPE、Byte-level BPE、Embedding 和特殊 Token。V3 是当前七章版本，V2 保留为早期实现和分镜参考。
+本项目通过数学推导、算法演示、架构解析和 Manim 动画讲解 AI 技术。教学路线涵盖机器学习基础、语言模型、多模态和模型优化等方向，并可持续扩展。项目范围和系列视觉规范见 [PROJECT_BRIEF.md](PROJECT_BRIEF.md) 和 [STYLE_GUIDE.md](STYLE_GUIDE.md)。
+
+当前仓库的制作任务是 **Stage 1 · Tokenizer V4 视觉升级**。Tokenizer 课程涵盖 Unicode、UTF-8、字符级 BPE、Byte-level BPE、Embedding 和特殊 Token。V3 是稳定的七章版本，V2 保留为早期实现和分镜参考。
 
 ## 安装
 
